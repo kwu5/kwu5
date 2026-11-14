@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Kaijian Wu
+# 👋 Hi, I'm Kai Wu
 
 
 💻 Software Engineer | Full-Stack · AI-Powered Apps · Cloud \
